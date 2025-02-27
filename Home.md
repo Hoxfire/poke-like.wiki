@@ -5,9 +5,10 @@
 > My idea for gameplay right now is Pokémon, but with wizard duels, but instead of creature collecting, your word collecting and piecing them together, kinda like Noita.
 
 ## [Initial Concepts](https://github.com/Hoxfire/poke-like/wiki/Initial-Concepts)
-> This page shows the progress of what I'm coming up with in these early stages.
+> A list of the initial concepts. The number may vary by instructor, but typically these are cut down to three for review and the final concept is pitched. The final three and the selected concept should be indicated in the document.
 ## Sprint Plans
 ## Sprint Retrospectives
 ## Research
 ## Production Lists
 ## Deliverables
+> This is where you post deliverables such as documents, presentations, and other items that do not have a designated spot on the Wiki that will be organized by Sprint.
