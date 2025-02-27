@@ -5,7 +5,9 @@
 > My idea for gameplay right now is Pokémon, but with wizard duels, but instead of creature collecting, your word collecting and piecing them together, kinda like Noita.
 
 ## [Initial Concepts](https://github.com/Hoxfire/poke-like/wiki/Initial-Concepts)
+> This page shows the progress of what I'm coming up with in these early stages.
 ## Sprint Plans
 ## Sprint Retrospectives
+## Research
 ## Production Lists
 ## Deliverables
