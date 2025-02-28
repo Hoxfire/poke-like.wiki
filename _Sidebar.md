@@ -1,6 +1,15 @@
 [Home](Home)
  
- <a href="https://github.com/Hoxfire/poke-like/wiki/Initial_Concepts">Initial Concepts</a>
+ <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Initial_Concepts">
+ Initial Concepts
+  </a></summary> <ul>
+ 
+   <li><a 
+    href="https://github.com/Hoxfire/poke-like/wiki/Sprint_1">
+     Art Concept Doc
+   </a></li>
+
+ </ul> </details>
 
  <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Sprint_Plans">
  Sprint Plans
