@@ -6,3 +6,8 @@
 **Noita**
 * I bought the game a while ago and loved the spell mechanic
 * Wizards are silly
+
+# Post effects
+**Chris Effects**
+* Lift color gamma
+* mid tones and highlights
