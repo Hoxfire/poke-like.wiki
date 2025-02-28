@@ -26,7 +26,7 @@
  
  <a href="https://github.com/Hoxfire/poke-like/wiki/Research">Research</a>
 
- <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Production_List">
+ <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Production_Lists">
  Production List
   </a></summary> <ul>
  
