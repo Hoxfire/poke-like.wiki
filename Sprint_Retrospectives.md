@@ -7,3 +7,6 @@
 ## what should I continue doing?
 
 # Actions Items
+| Action Items | Status |
+|--------------|--------|
+| Action Item 1| New    |
