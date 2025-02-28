@@ -1,1 +1,1 @@
-![](https://s3.ezgif.com/tmp/ezgif-32e20f4647d889.webp)
+![](https://github.com/Hoxfire/poke-like/blob/main/Wiki%20Resources/mockup.gif)
