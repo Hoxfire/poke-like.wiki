@@ -1,3 +1,2 @@
 - [Home](Home)
  - [Sprint Plans](Sprint_Plans)
-  - [Sprint 1](Sprint_Plans/Sprint1)
