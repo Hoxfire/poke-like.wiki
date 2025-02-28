@@ -1,1 +1,8 @@
-Research
+# Game Inspirations
+**Pokemon Blue**
+* I've always loved Pokémon since I was little and since middle school I've been obsessed with making games for the gameboy
+> * I was playing blue and realised I could make this and decided to make it
+
+**Noita**
+* I bought the game a while ago and loved the spell mechanic
+* Wizards are silly
