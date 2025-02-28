@@ -8,18 +8,25 @@ Work as a team to describe the major features that your team will be tackling th
 
 Production
 * TBD
+
 Design
 * TBD
+
 Art
 * TBD
+
 Example: Create two art concepts.
+
 * Build a mood board for concept #1 - Sarah, 1hr
 * Draft a slide deck for concept #1 - Sarah, 1hr
 * Build a mood board for concept #2 - Sam, 1hr
 * Draft a slide deck for concept #2 - Sam, 1hr
+
 Programming
 * TBD
+
 Sound
 * TBD
+
 ## Sprint Risk Summary
 Describe the risks, challenges, potential blocks, or interdependencies for this sprint. How are you mitigating risk?
