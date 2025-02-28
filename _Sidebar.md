@@ -1,4 +1,4 @@
-<details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki">Home</a></summary> <ul>
+[Home](Home)
  
  <a href="https://github.com/Hoxfire/poke-like/wiki/Initial_Concepts">Initial Concepts</a>
 
@@ -45,4 +45,3 @@
      
 
  </ul> </details>
-</ul> </details>
