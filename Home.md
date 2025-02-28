@@ -6,9 +6,14 @@
 
 ## [Initial Concepts](https://github.com/Hoxfire/poke-like/wiki/Initial-Concepts)
 > A list of the initial concepts. The number may vary by instructor, but typically these are cut down to three for review and the final concept is pitched. The final three and the selected concept should be indicated in the document.
-## Sprint Plans
+## [Sprint Plans](https://github.com/Hoxfire/poke-like/wiki/Sprint-Plans)
+> Each month, I am required to create a sprint plan within 24 hours of the sprint start time(The First). 
+> Each sprint plan should be nested underneath this page.
 ## Sprint Retrospectives
+> After each sprint I will be going over what was done, how it can be done better, and what should stay the same.
 ## Research
+> This is a centralized repository of research done by me. The extent of this will vary. This should be in the form of an annotated bibliography.
 ## Production Lists
+> All needed assets should be added to this section
 ## [Deliverables](https://github.com/Hoxfire/poke-like/wiki/Deliverables)
 > This is where you post deliverables such as documents, presentations, and other items that do not have a designated spot on the Wiki that will be organized by Sprint.
