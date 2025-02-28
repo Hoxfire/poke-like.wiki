@@ -1,0 +1,75 @@
+= My Game Documentation
+John Doe <john@example.com>
+v1.0, 2025-02-27
+
+:toc:
+:toc-title: Table of Contents
+:sectnums:
+
+== Introduction
+
+This is a brief introduction to our game.
+
+== Gameplay
+
+=== Controls
+
+[cols="1,2"]
+|===
+|Key |Action
+
+|W
+|Move forward
+
+|S
+|Move backward
+
+|A
+|Strafe left
+
+|D
+|Strafe right
+|===
+
+=== Mechanics
+
+Here's a list of core game mechanics:
+
+* Resource management
+* Character progression
+* Crafting system
+
+[NOTE]
+====
+The crafting system is still under development and may change in future updates.
+====
+
+== Development
+
+=== Tools Used
+
+We use the following tools for development:
+
+. Unity Engine
+. Visual Studio Code
+. Blender
+. Photoshop
+
+=== Project Timeline
+
+[source,ruby]
+----
+require 'date'
+
+def project_duration
+  start_date = Date.new(2024, 1, 1)
+  end_date = Date.new(2025, 12, 31)
+  (end_date - start_date).to_i
+end
+
+puts "Project duration: #{project_duration} days"
+----
+
+== Conclusion
+
+Thank you for reading our game documentation!
