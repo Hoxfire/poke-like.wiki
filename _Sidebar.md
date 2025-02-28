@@ -1,2 +1,2 @@
 - [Home](Home)
-- [Sprint Plans](SprintPlans)
+- [Sprint Plans](Sprint_Plans)
