@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Sprint Plans](Sprint Plans)
- - [Sprint 1](Sprint Plans\Sprint 1)
+ - [Sprint Plans](Sprint Plans)
+  - [Sprint 1](Sprint Plans\Sprint 1)
