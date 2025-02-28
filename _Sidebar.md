@@ -47,10 +47,25 @@
 
  </ul> </details>
 
- <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Deliverables">
+ <details> <summary><a>
  Deliverables
   </a></summary> <ul>
  
+  <details> <summary><a>
+   Game Design </a></summary> <ul>
+   
+   <li><a>
+    Game Design Document
+   </a></li>
 
+   <li><a>
+    Game Concept Document
+   </a></li> 
+
+   <li><a>
+    Visual Design Summary
+   </a></li> 
+
+  </ul> </details>
 
  </ul> </details>
