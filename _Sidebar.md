@@ -5,7 +5,7 @@
   </a></summary> <ul>
  
    <li><a 
-    href="https://github.com/Hoxfire/poke-like/wiki/Sprint_1">
+    href="https://github.com/Hoxfire/poke-like/wiki/Art-Concept-Doc">
      Art Concept Doc
    </a></li>
 
@@ -51,6 +51,6 @@
  Deliverables
   </a></summary> <ul>
  
-     
+
 
  </ul> </details>
