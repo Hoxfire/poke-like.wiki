@@ -68,4 +68,24 @@
 
   </ul> </details>
 
+  <details> <summary><a>
+   Game Art </a></summary> <ul>
+   
+   <li><a 
+    href="https://github.com/Hoxfire/poke-like/wiki/Art-Concept-Doc">
+     Art Concept Doc
+   </a></li>
+
+   <li><a 
+    href="https://github.com/Hoxfire/poke-like/wiki/Art-Asset-List">
+     Art Asset List
+   </a></li> 
+
+   <li><a>
+    Art Document
+   </a></li> 
+
+  </ul> </details>
+
+
  </ul> </details>
