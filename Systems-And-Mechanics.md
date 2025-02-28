@@ -1,5 +1,14 @@
 # Systems and Mechanics
 ## Core Game Loop Features
+
+### Movement
+**Input**
+* The player can move in the 4 cardinal direction (Up, Down, Left, and Right)
+> * Using the keys W, A, S, and D
+> * Posiibly Using the D-Pad and/or the left thumb-stick
+
+### Interaction
+
 ## Other Features
 ### Visual Effects
 * Post Processing
