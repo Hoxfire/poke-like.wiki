@@ -28,9 +28,19 @@
   </a></summary> <ul>
  
    <li><a 
+    href="https://github.com/Hoxfire/poke-like/wiki/Systems-And-Mechanics">
+     Systems And Mechanics 
+   </a></li> 
+
+   <li><a 
     href="https://github.com/Hoxfire/poke-like/wiki/Art-Asset-List">
      Art Asset List
-   </a></li>  
+   </a></li> 
+
+   <li><a 
+    href="https://github.com/Hoxfire/poke-like/wiki/Sound-Asset-List">
+     Sound Asset List
+   </a></li> 
 
  </ul> </details>
 
