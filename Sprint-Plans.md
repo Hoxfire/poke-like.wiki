@@ -15,12 +15,12 @@ Design
 Art
 * TBD
 
-Example: Create two art concepts.
+* Example: Create two art concepts.
 
-* Build a mood board for concept #1 - Sarah, 1hr
-* Draft a slide deck for concept #1 - Sarah, 1hr
-* Build a mood board for concept #2 - Sam, 1hr
-* Draft a slide deck for concept #2 - Sam, 1hr
+> * Build a mood board for concept #1 - Sarah, 1hr
+> * Draft a slide deck for concept #1 - Sarah, 1hr
+> * Build a mood board for concept #2 - Sam, 1hr
+> * Draft a slide deck for concept #2 - Sam, 1hr
 
 Programming
 * TBD
