@@ -1,4 +1,10 @@
 <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki">Home</a></summary> <ul>
+ 
+ <a href="https://github.com/Hoxfire/poke-like/wiki/Initial_Concepts">Initial Concepts</a>
+
+ <a href="https://github.com/Hoxfire/poke-like/wiki/Sprint_Retrospectives">Sprint Retrospectives</a>
+ 
+ <a href="https://github.com/Hoxfire/poke-like/wiki/Research">Research</a>
 
  <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Sprint_Plans">Sprint Plans</a></summary> <ul>
  
@@ -9,4 +15,21 @@
 
  </ul> </details>
 
+ <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Production_List">Production List</a></summary> <ul>
+ 
+ <li><a 
+ href="https://github.com/Hoxfire/poke-like/wiki/Sprint_1">
+ Sprint 1
+ </a></li>  
+
+ </ul> </details>
+
+ <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Deliverables">Deliverables</a></summary> <ul>
+ 
+ <li><a 
+ href="https://github.com/Hoxfire/poke-like/wiki/Sprint_1">
+ Sprint 1
+ </a></li>  
+
+ </ul> </details>
 </ul> </details>
