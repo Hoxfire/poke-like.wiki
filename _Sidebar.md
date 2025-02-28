@@ -54,7 +54,7 @@
   <details> <summary><a>
    Game Design </a></summary> <ul>
    
-   <li><a>
+   <li><a href="https://github.com/Hoxfire/poke-like/wiki/Game-Design-Document">
     Game Design Document
    </a></li>
 
