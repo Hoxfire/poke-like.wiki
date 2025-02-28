@@ -62,8 +62,8 @@
     Game Concept Document
    </a></li> 
 
-   <li><a>
-    Visual Design Summary
+   <li><a href="https://github.com/Hoxfire/poke-like/wiki/Visual-Design-Guide">
+    Visual Design Guide
    </a></li> 
 
   </ul> </details>
