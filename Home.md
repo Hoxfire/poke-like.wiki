@@ -10,5 +10,5 @@
 ## Sprint Retrospectives
 ## Research
 ## Production Lists
-## Deliverables
+## [Deliverables](https://github.com/Hoxfire/poke-like/wiki/Deliverables)
 > This is where you post deliverables such as documents, presentations, and other items that do not have a designated spot on the Wiki that will be organized by Sprint.
