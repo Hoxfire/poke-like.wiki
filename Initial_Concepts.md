@@ -1,4 +1,4 @@
-Concept Iteration 1
+# Concept Iteration 1
 I wanna make a collecting and battling game, but I don't wanna do a creature battler.
 Sooooo, what I'm thinking is that the player is on a search for knowledge and using it to showcase what they've learned.
 
