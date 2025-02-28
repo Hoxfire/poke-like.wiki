@@ -42,6 +42,8 @@ The player will be in different levels in an academy, which lets them get furthe
 
 ## Art Direction
 
+A 1-bit art style heavily using post-processing effects to basically put a filter on to change the color of the different art assets to give a better effect of defereciation and could be used in the game to denote what element that asset is supposed to have.
+
 > A summary of the art direction and why it brings value to the game. Focus on how it will affect the player experience.
 
 ## Sound Design
