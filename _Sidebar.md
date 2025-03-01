@@ -48,7 +48,7 @@
  </ul> </details>
 
  <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Disciplines">
- Deliverables
+ Disciplines
   </a></summary> <ul>
  
   <details> <summary><a>
