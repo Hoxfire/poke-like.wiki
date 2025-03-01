@@ -28,3 +28,4 @@
 * anything from the lesser and greater keys of Solomon
 * goetia so that's deamon summoning shit
 * the black pullet
+* Qanallah stuff the sephirots and the Qaballah
