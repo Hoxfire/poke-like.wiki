@@ -18,3 +18,13 @@
 * Natural Majic
 
 **Mr. O's additions**
+> thank you dad, big help to get material from a certified expert
+* Fairies by Brian froid and alan lee
+* Hieropgyphica by Dr John Dee
+* The book of Abramelin the Mage by Aleister Crowley
+* Garganrua and Pantagreul by Paracelsus
+* The Ritual of high magick by Eliphas Levi
+* Assirian ritual of the bornless one
+* anything from the lesser and greater keys of Solomon
+* goetia so that's deamon summoning shit
+* the black pullet
