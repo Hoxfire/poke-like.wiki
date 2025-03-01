@@ -19,6 +19,7 @@
 
 **Mr. O's additions**
 > these are all books about real historical magic
+
 > thank you dad, big help to get material from a certified expert
 * Fairies by Brian froid and alan lee
 * Hieropgyphica by Dr John Dee
