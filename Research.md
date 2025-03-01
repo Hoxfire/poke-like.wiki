@@ -21,7 +21,7 @@
 > these are all books about real historical magic
 
 > thank you dad, big help to get material from a certified expert
-* Fairies by Brian froid and alan lee
+* Faeries by Brian froud and alan lee
 * Hieropgyphica by Dr John Dee
 * The book of Abramelin the Mage by Aleister Crowley
 * Garganrua and Pantagreul by Paracelsus
