@@ -37,6 +37,7 @@ The player will be in different levels in an academy, which lets them get furthe
 > The game mechanics used in the game and the systems needed to implement the game and make it playable. This should be developed as an ongoing conversation with the programmer(s). This should be detailed. Mechanics and Systems should make up the bulk of this document. The content should focus on the gameplay and how it relates to the game's intent. While the structure can mirror the programmer's version of this section, and probably should, they will be focussing on risk and implementation instead of the player's gaming experience.
 
 # Aesthetic Direction
+Purple(#a692b0) will represent something magical
 
 > A summary of the aesthetic direction of the game. This should be developed as an ongoing conversation with the artist(s) and sound designers. You can use the corresponding section in the Game Concept Document as a starting point, but this should evolve into a more robust version over time. This should include the following:
 
