@@ -2,29 +2,24 @@
 Write a three to five-sentence summary of what will be happening during this sprint.
 
 # Features (User Stories) and Key Tasks
-Work as a team to describe the major features that your team will be tackling this sprint (this week), then break that down into smaller tasks. For each task, indicate the "assignee" (who will be responsible for completing the task) and a time estimate (how long the assignee thinks the task will take to complete). (Delete this instructional text when done)
+I want to finish documenting the concepts
 
 Production
-* TBD
+* make projects/issues(4h)
+* Start on organizing documentation(2h)
 
 Design
-* TBD
+* Systems List(Draft)(1h 30m)
+* Gam Concept Doc(Draft)(1h)
 
 Art
-* TBD
-
-* Example: Create two art concepts.
-
-> * Build a mood board for concept #1 - Sarah, 1hr
-> * Draft a slide deck for concept #1 - Sarah, 1hr
-> * Build a mood board for concept #2 - Sam, 1hr
-> * Draft a slide deck for concept #2 - Sam, 1hr
+* Art Concept Doc(Draft)(1h)
 
 Programming
-* TBD
+* Begin Architecture(2h)
 
 Sound
-* TBD
+* some sketches(2h)
 
 # Sprint Risk Summary
-Describe the risks, challenges, potential blocks, or interdependencies for this sprint. How are you mitigating risk?
+The first early part of the gam, setting up the wiki and starting to make a rough idea of what the game is gonna be.
