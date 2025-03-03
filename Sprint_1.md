@@ -19,4 +19,4 @@ Sound
 * some sketches(2h)
 
 # Sprint Risk Summary
-The first early part of the gam, setting up the wiki and starting to make a rough idea of what the game is gonna be.
+I don't have as much time as I'd like, and I have no experience pacing myself on a project like this,, so I don't know what will get done or how much time I can commit to it.
