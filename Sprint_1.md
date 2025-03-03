@@ -1,8 +1,5 @@
 # Sprint Summary
-Write a three to five-sentence summary of what will be happening during this sprint.
-
-# Features (User Stories) and Key Tasks
-I want to finish documenting the concepts
+Setting up for the rest of the project
 
 Production
 * make projects/issues(4h)
