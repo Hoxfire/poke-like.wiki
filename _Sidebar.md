@@ -90,7 +90,8 @@
   <details> <summary><a>
    Game Programming </a></summary> <ul>
    
-   <li><a>
+   <li><a 
+   href="https://github.com/Hoxfire/poke-like/wiki/Technical_Plan">
      Technical Plan
    </a></li>
 
