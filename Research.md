@@ -7,6 +7,10 @@
 * I bought the game a while ago and loved the spell mechanic
 * Wizards are silly
 
+**Star of Providence**
+* Adams suggestion
+* very similar word stuff
+
 # Post effects
 **Chris Effects**
 * Lift color gamma
