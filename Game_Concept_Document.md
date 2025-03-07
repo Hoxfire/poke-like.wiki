@@ -1,4 +1,4 @@
-word/wand spell making system
+## word/wand spell making system
 
 wands have slots for words to make spells
 
