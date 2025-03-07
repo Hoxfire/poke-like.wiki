@@ -1,47 +1,47 @@
 [Home](Home)
  
- <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Initial_Concepts">
+ <details> <summary><a href="Initial_Concepts.md">
  Initial Concepts
   </a></summary> <ul>
  
    <li><a 
-    href="https://github.com/Hoxfire/poke-like/wiki/Art-Concept-Doc">
+    href="Art-Concept-Doc.md">
      Art Concept Doc
    </a></li>
 
  </ul> </details>
 
- <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Sprint_Plans">
+ <details> <summary><a href="Sprint_Plans.md">
  Sprint Plans
   </a></summary> <ul>
  
    <li><a 
-    href="https://github.com/Hoxfire/poke-like/wiki/Sprint_1">
+    href="Sprint_1.md">
      Sprint 1
    </a></li>  
 
  </ul> </details>
 
- <a href="https://github.com/Hoxfire/poke-like/wiki/Sprint_Retrospectives">Sprint Retrospectives</a>
+ <a href="Sprint_Retrospectives.md">Sprint Retrospectives</a>
  
- <a href="https://github.com/Hoxfire/poke-like/wiki/Research">Research</a>
+ <a href="Research.md">Research</a>
 
- <details> <summary><a href="https://github.com/Hoxfire/poke-like/wiki/Production_Lists">
+ <details> <summary><a href="Production_Lists.md">
  Production List
   </a></summary> <ul>
  
    <li><a 
-    href="https://github.com/Hoxfire/poke-like/wiki/Systems-And-Mechanics">
+    href="Systems-And-Mechanics.md">
      Systems And Mechanics 
    </a></li> 
 
    <li><a 
-    href="https://github.com/Hoxfire/poke-like/wiki/Art-Asset-List">
+    href="Art-Asset-List.md">
      Art Asset List
    </a></li> 
 
    <li><a 
-    href="https://github.com/Hoxfire/poke-like/wiki/Sound-Asset-List">
+    href="Sound-Asset-List.md">
      Sound Asset List
    </a></li> 
 
